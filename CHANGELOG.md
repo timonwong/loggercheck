@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.2](https://github.com/timonwong/loggercheck/compare/v0.13.1...v0.13.2) (2026-12-15)
+
+
+### Dependencies
+
+* bump golang.org/x/tools from 0.52.0 to 0.54.0 ([#133](https://github.com/timonwong/loggercheck/issues/133)) ([50045b7](https://github.com/timonwong/loggercheck/commit/50045b758bf948776084014486887957647559ca))
+
 ## [0.13.1](https://github.com/timonwong/loggercheck/compare/v0.13.0...v0.13.1) (2026-10-19)
 
 
